@@ -1,7 +1,7 @@
 {
   "status": "接続成功",
-  "message": "公式ページを確認しました。3ページ取得成功、関連リンク32件。",
-  "updatedAt": "2026-11-30T11:49:57+09:00",
+  "message": "公式ページを確認しました。3ページ取得成功、関連リンク31件。",
+  "updatedAt": "2026-12-01T19:03:32+09:00",
   "news": [
     {
       "title": "『ぽこ あ ポケモン エキスパンションパス』 発売中！第2弾は12月9日配信予定！",
@@ -104,13 +104,8 @@
       "source": "特集・新商品"
     },
     {
-      "title": "モンコレシリーズ再入荷商品をチェック！",
-      "url": "https://www.pokemoncenter-online.com/search/?srule=top-new-product&q=モンコレ再入荷",
-      "source": "特集・新商品"
-    },
-    {
       "title": "『Pokémon LEGENDS Z-A』が好評発売中！",
-      "url": "https://www.pokemoncenter-online.com/feature/special2025.html",
+      "url": "https://www.pokemoncenter-online.com/games/?q=『Pokémon%20LEGENDS%20Z-A』&prefn1=releaseStatus&prefv1=1",
       "source": "特集・新商品"
     },
     {
