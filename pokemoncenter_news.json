@@ -1,7 +1,7 @@
 {
   "status": "取得失敗",
   "message": "公式ページを取得できませんでした。アクセス制限などの可能性があります。",
-  "updatedAt": "2026-12-04T19:44:27+09:00",
+  "updatedAt": "2026-12-05T11:58:37+09:00",
   "news": [],
   "errors": [
     "ポケモンセンターオンライン: HTTPError HTTP Error 403: Forbidden",
