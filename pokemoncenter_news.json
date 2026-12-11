@@ -1,7 +1,7 @@
 {
   "status": "接続成功",
-  "message": "公式ページを確認しました。3ページ取得成功、関連リンク26件。",
-  "updatedAt": "2026-12-10T18:51:32+09:00",
+  "message": "公式ページを確認しました。3ページ取得成功、関連リンク24件。",
+  "updatedAt": "2026-12-11T19:59:39+09:00",
   "news": [
     {
       "title": "『ぽこ あ ポケモン エキスパンションパス』 発売中！第2弾は12月9日配信！",
@@ -119,18 +119,8 @@
       "source": "新商品・予約商品"
     },
     {
-      "title": "【予約】ポケットモンスター　ビジュアルアートブック　BOOK1",
-      "url": "https://www.pokemoncenter-online.com/9784824018731.html",
-      "source": "新商品・予約商品"
-    },
-    {
       "title": "【予約】ポケットモンスター　ビジュアルアートブック　BOOK2",
       "url": "https://www.pokemoncenter-online.com/9784824018748.html",
-      "source": "新商品・予約商品"
-    },
-    {
-      "title": "【予約】ポケットモンスター　ビジュアルアートブック　BOOK3",
-      "url": "https://www.pokemoncenter-online.com/9784824018755.html",
       "source": "新商品・予約商品"
     }
   ],

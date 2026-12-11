@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10 18:51",
+  "updatedAt": "2026-12-11 19:59",
   "products": [
     {
       "name": "「ピカピカボックス2027」が、ポケモンセンターオンラインに登場！",
@@ -492,10 +492,10 @@
       "source": "ポケモン公式サイト"
     },
     {
-      "name": "ぬいぐるみブランド「Ｔｙ」のビーニーバウンサーにポケモンが登場！",
+      "name": "「Ty」のビーニーバウンサーから3種のポケモンが登場中！",
       "category": "公式サイト掲載",
-      "image": "https://www.pokemon.co.jp/PostImages/ffa2cc30f976b7078bb16f6f59422733cb6345d5.jpg",
-      "releaseDate": "公式掲載日: 2026.11.13",
+      "image": "https://www.pokemon.co.jp/PostImages/d97a98c62110f2974b475de3a142628e02e31083.jpg",
+      "releaseDate": "公式掲載日: 2026.12.11",
       "preorderDate": "",
       "price": "公式詳細ページで確認",
       "url": "https://utopia-shop.com/collections/pokemon",
@@ -1099,6 +1099,96 @@
       "preorderDate": "",
       "price": "公式詳細ページで確認",
       "url": "https://bandai-hobby.net/site/pokemon/plakoro/products/st11/",
+      "source": "ポケモン公式サイト"
+    },
+    {
+      "name": "もふぐっとカラーセレクションシリーズに、白色のポケモンたちが登場！",
+      "category": "公式サイト掲載",
+      "image": "https://www.pokemon.co.jp/PostImages/16afab15fd819059d318295a20c04a46dffa97da.jpg",
+      "releaseDate": "公式掲載日: 2026.12.11",
+      "preorderDate": "",
+      "price": "公式詳細ページで確認",
+      "url": "https://bsp-prize.jp/item/2842104/",
+      "source": "ポケモン公式サイト"
+    },
+    {
+      "name": "タカラトミーアーツから、「Twinkle Star Idol」テーマの商品が登場！",
+      "category": "公式サイト掲載",
+      "image": "https://www.pokemon.co.jp/PostImages/354c67ce3efc0ace37221315f3cfce5f6939b394.png",
+      "releaseDate": "公式掲載日: 2026.12.11",
+      "preorderDate": "",
+      "price": "公式詳細ページで確認",
+      "url": "https://www.takaratomy-arts.co.jp/specials/pokepeace/",
+      "source": "ポケモン公式サイト"
+    },
+    {
+      "name": "「COUNTDOWN JAPAN 26/27」にポケピースのグッズが登場！",
+      "category": "公式サイト掲載",
+      "image": "https://www.pokemon.co.jp/PostImages/c3d6115ea61f5d5b80f87e756ef0c2bf6940f84e.jpg",
+      "releaseDate": "公式掲載日: 2026.12.11",
+      "preorderDate": "",
+      "price": "公式詳細ページで確認",
+      "url": "https://countdownjapan.jp/2627/goods/",
+      "source": "ポケモン公式サイト"
+    },
+    {
+      "name": "ポケモンヌードルに、ほのおタイプ・こおりタイプをもつポケモンが登場",
+      "category": "公式サイト掲載",
+      "image": "https://www.pokemon.co.jp/PostImages/d26b45ed3a80e0a8717c818e89276818dd89e2cc.jpg",
+      "releaseDate": "公式掲載日: 2026.12.11",
+      "preorderDate": "",
+      "price": "公式詳細ページで確認",
+      "url": "https://www.sanyofoods.co.jp/pokemon/campaign2026/",
+      "source": "ポケモン公式サイト"
+    },
+    {
+      "name": "セガより、ピカチュウがデザインされたふわふわ生地の大きな毛布が登場",
+      "category": "公式サイト掲載",
+      "image": "https://www.pokemon.co.jp/PostImages/04973bc473cc429729d0d0fe2d16401c5c027fc0.jpg",
+      "releaseDate": "公式掲載日: 2026.12.11",
+      "preorderDate": "",
+      "price": "公式詳細ページで確認",
+      "url": "https://segaplaza.jp/prize/H120630/",
+      "source": "ポケモン公式サイト"
+    },
+    {
+      "name": "モンコレの「ぽこ あ ポケモン コレクション」に新商品が登場！",
+      "category": "公式サイト掲載",
+      "image": "https://www.pokemon.co.jp/PostImages/bd3165797a529b30c3c901662022547d8fb27209.jpg",
+      "releaseDate": "公式掲載日: 2026.12.11",
+      "preorderDate": "",
+      "price": "公式詳細ページで確認",
+      "url": "https://www.takaratomy.co.jp/products/pokemon/pocoapokemon/#trolley_set",
+      "source": "ポケモン公式サイト"
+    },
+    {
+      "name": "モンコレに「メタモン（ハット・メタモンカラー）」が登場！",
+      "category": "公式サイト掲載",
+      "image": "https://www.pokemon.co.jp/PostImages/17b981d3092635f3dac7d16c439c132d34697993.jpg",
+      "releaseDate": "公式掲載日: 2026.12.11",
+      "preorderDate": "",
+      "price": "公式詳細ページで確認",
+      "url": "https://www.takaratomy.co.jp/products/pokemon/pocoapokemon/#ditto2612",
+      "source": "ポケモン公式サイト"
+    },
+    {
+      "name": "ソフビフィギュアシリーズ「SOFVIMATES」より、カメックスが登場！",
+      "category": "公式サイト掲載",
+      "image": "https://www.pokemon.co.jp/PostImages/da5a62d9714115e4872d27f9b689fefb229d0a21.jpg",
+      "releaseDate": "公式掲載日: 2026.12.11",
+      "preorderDate": "",
+      "price": "公式詳細ページで確認",
+      "url": "https://bsp-prize.jp/item/2840179/",
+      "source": "ポケモン公式サイト"
+    },
+    {
+      "name": "「ポケモンプラモコレクション セレクトシリーズ」にディアルガが登場",
+      "category": "公式サイト掲載",
+      "image": "https://www.pokemon.co.jp/PostImages/a816a135fd5d408ad765fd1b95d3b9fb6b669ff8.jpg",
+      "releaseDate": "公式掲載日: 2026.12.11",
+      "preorderDate": "",
+      "price": "公式詳細ページで確認",
+      "url": "https://bandai-hobby.net/item/01_7284/",
       "source": "ポケモン公式サイト"
     }
   ]
