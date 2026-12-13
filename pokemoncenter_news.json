@@ -1,7 +1,7 @@
 {
   "status": "接続成功",
   "message": "公式ページを確認しました。3ページ取得成功、関連リンク24件。",
-  "updatedAt": "2026-12-12T20:18:35+09:00",
+  "updatedAt": "2026-12-13T18:13:01+09:00",
   "news": [
     {
       "title": "『ぽこ あ ポケモン エキスパンションパス』 発売中！第2弾は12月9日配信！",
@@ -27,6 +27,11 @@
       "title": "2024年09月18日 モバイルバッテリー（発売元：株式会社ポケモン）の自主回収およびご返金に関する再度のお知らせとお願い",
       "url": "https://www.pokemoncenter-online.com/news/?id=20240918",
       "source": "ポケモンセンターオンライン"
+    },
+    {
+      "title": "【予約】ポケットモンスター　ビジュアルアートブック　BOOK2",
+      "url": "https://www.pokemoncenter-online.com/9784824018748.html",
+      "source": "新商品・予約商品"
     },
     {
       "title": "2026年11月27日 12月1日（火）～12月7日（月）ポケモンカードゲーム30周年記念商品の抽選販売について",
@@ -116,11 +121,6 @@
     {
       "title": "予約",
       "url": "https://www.pokemoncenter-online.com/on/demandware.store/Sites-POL-Site/ja_JP/Search-ShowAjax?prefn1=releaseType&prefv1=1%7c2&srule=top-new-product&inStock=1",
-      "source": "新商品・予約商品"
-    },
-    {
-      "title": "【予約】ポケットモンスター　ビジュアルアートブック　BOOK2",
-      "url": "https://www.pokemoncenter-online.com/9784824018748.html",
       "source": "新商品・予約商品"
     }
   ],
