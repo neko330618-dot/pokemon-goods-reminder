@@ -1,7 +1,7 @@
 {
   "status": "接続成功",
-  "message": "公式ページを確認しました。3ページ取得成功、関連リンク23件。",
-  "updatedAt": "2026-12-14T18:36:11+09:00",
+  "message": "公式ページを確認しました。3ページ取得成功、関連リンク24件。",
+  "updatedAt": "2026-12-16T00:33:27+09:00",
   "news": [
     {
       "title": "『ぽこ あ ポケモン エキスパンションパス』 発売中！第2弾は12月9日配信！",
@@ -11,6 +11,16 @@
     {
       "title": "新商品",
       "url": "https://www.pokemoncenter-online.com/search/?prefn1=releaseType&prefv1=1&srule=top-new-product",
+      "source": "新商品・予約商品"
+    },
+    {
+      "title": "再入荷",
+      "url": "https://www.pokemoncenter-online.com/search/?prefn1=releaseType&prefv1=2",
+      "source": "新商品・予約商品"
+    },
+    {
+      "title": "ポケモンセンターオリジナルグッズ",
+      "url": "https://www.pokemoncenter-online.com/search/?prefn1=ecCategoryTier1&prefv1=1",
       "source": "新商品・予約商品"
     },
     {
@@ -61,11 +71,6 @@
     {
       "title": "予約・受注商品",
       "url": "https://www.pokemoncenter-online.com/feature-list/#title-reserved-goods",
-      "source": "特集・新商品"
-    },
-    {
-      "title": "再入荷した商品をチェックしよう！",
-      "url": "https://www.pokemoncenter-online.com/search/?prefn1=releaseType&prefv1=2",
       "source": "特集・新商品"
     },
     {
