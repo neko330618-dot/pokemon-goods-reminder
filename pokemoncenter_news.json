@@ -1,7 +1,11 @@
 {
-  "status": "接続成功",
-  "message": "公式ページを確認しました。3ページ取得成功、関連リンク0件。",
-  "updatedAt": "2026-12-17T10:51:39+09:00",
+  "status": "取得失敗",
+  "message": "公式ページを取得できませんでした。アクセス制限などの可能性があります。",
+  "updatedAt": "2026-12-18T09:52:51+09:00",
   "news": [],
-  "errors": []
+  "errors": [
+    "ポケモンセンターオンライン: HTTPError HTTP Error 403: Forbidden",
+    "特集・新商品: HTTPError HTTP Error 403: Forbidden",
+    "新商品・予約商品: HTTPError HTTP Error 403: Forbidden"
+  ]
 }
